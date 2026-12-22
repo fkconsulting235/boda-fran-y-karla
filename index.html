@@ -24,6 +24,7 @@
   --soft: #6E5A30;
   --tan: #B9A06B;
   --line: #E4D9BE;
+  --olive: #6B7233;
   --display: "Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
   --body: "Lora", Georgia, "Times New Roman", serif;
   color-scheme: light;
@@ -114,6 +115,7 @@ button, a { font: inherit; }
   display: flex; flex-direction: column; align-items: center; gap: 14px;
 }
 .eyebrow { font-size: 12px; letter-spacing: .32em; text-transform: uppercase; color: var(--soft); font-weight: 500; }
+.eyebrow, .hora { color: var(--olive); }
 .hero-names { font-family: var(--display); font-weight: 400; color: var(--gold); font-size: clamp(30px, 9vw, 44px); line-height: 1.12; text-wrap: balance; }
 .hero-names i { display: block; font-size: .55em; line-height: 1.3; }
 .hero-date { color: var(--soft); }
@@ -125,11 +127,11 @@ button, a { font: inherit; }
 
 .fecha { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 18px; width: 100%; max-width: 340px; }
 .fecha .d { font-family: var(--display); font-size: 76px; line-height: 1; color: var(--gold); }
-.fecha .t { font-size: 13px; letter-spacing: .26em; text-transform: uppercase; font-weight: 500; line-height: 1.8; padding-block: 8px; border-block: 1px solid var(--tan); }
+.fecha .t { font-size: 13px; letter-spacing: .26em; text-transform: uppercase; font-weight: 500; line-height: 1.8; padding-block: 8px; border-block: 1px solid var(--olive); }
 .hora { font-size: 13px; letter-spacing: .3em; text-transform: uppercase; font-weight: 500; color: var(--soft); }
 
 .count { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; width: 100%; max-width: 340px; }
-.count div { border: 1px solid var(--line); border-radius: 4px; padding: 12px 4px 10px; background: var(--card); }
+.count div { border: 1px solid var(--line); border-top: 2px solid var(--olive); border-radius: 4px; padding: 12px 4px 10px; background: var(--card); }
 .count b { display: block; font-family: var(--display); font-weight: 400; font-size: 30px; line-height: 1.1; color: var(--gold); font-variant-numeric: tabular-nums; }
 .count span { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--soft); }
 
@@ -137,7 +139,7 @@ button, a { font: inherit; }
 .cal-head, .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); }
 .cal-head span { font-size: 12px; letter-spacing: .12em; color: var(--soft); padding-bottom: 8px; }
 .cal-grid span { height: 38px; display: grid; place-items: center; font-size: 15px; font-variant-numeric: tabular-nums; }
-.cal-grid .on { background: var(--gold); color: #FFFFFF; border-radius: 50%; font-weight: 500; }
+.cal-grid .on { background: var(--olive); color: #FFFFFF; border-radius: 50%; font-weight: 500; }
 
 .lugar-n { font-family: var(--display); font-size: 32px; line-height: 1.15; color: var(--gold); }
 .addr { color: var(--soft); max-width: 340px; }
@@ -148,6 +150,17 @@ button, a { font: inherit; }
 .mapa svg { display: block; width: 100%; height: auto; }
 .mapa .pie { display: block; padding: 12px; text-align: center; font-size: 14px; letter-spacing: .06em; font-weight: 500; color: var(--gold); border-top: 1px solid var(--line); }
 
+.adultos { width: 100%; max-width: 340px; padding: 18px 8px; border-block: 1px solid var(--olive); display: flex; flex-direction: column; gap: 6px; }
+.adultos p:last-child { font-style: italic; color: var(--soft); font-size: 16px; text-wrap: balance; }
+.rsvp { width: 100%; max-width: 320px; display: flex; flex-direction: column; align-items: stretch; gap: 12px; text-align: left; }
+.rsvp label { display: flex; flex-direction: column; gap: 4px; font-size: 14px; color: var(--soft); }
+.rsvp input, .rsvp select { font: inherit; font-size: 16px; min-height: 46px; padding: 0 14px; width: 100%; color: var(--ink); background: var(--card); border: 1px solid var(--olive); border-radius: 4px; }
+.rsvp .btn { background: var(--olive); }
+.rsvp .btn:hover { background: #555B27; }
+.rsvp .btn:disabled { opacity: .6; cursor: default; transform: none; }
+.rsvp .trampa { display: none; }
+.rsvp-msg { max-width: 340px; color: var(--olive); font-weight: 500; text-wrap: balance; }
+.rsvp-msg:empty { display: none; }
 .gift-btn {
   width: 100%; max-width: 320px; background: var(--card); color: var(--gold);
   border: 1.5px solid var(--gold); border-radius: 4px; padding: 18px 16px; cursor: pointer;
@@ -198,7 +211,7 @@ button, a { font: inherit; }
 
 <svg class="defs" aria-hidden="true" focusable="false">
   <defs>
-    <g id="hoja" fill="none" stroke="#B9A06B" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round">
+    <g id="hoja" fill="none" stroke="#8C9450" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round">
       <path d="M0 0 C10 -14 10 -36 0 -56 C-10 -36 -10 -14 0 0Z"></path>
       <path d="M0 -3 L0 -48"></path>
       <path d="M0 -14 L6 -22 M0 -14 L-6 -22 M0 -26 L7 -34 M0 -26 L-7 -34 M0 -38 L4 -43 M0 -38 L-4 -43"></path>
@@ -277,7 +290,7 @@ button, a { font: inherit; }
   <section class="sec">
     <p class="lead">Con la bendición de la vida, te invitamos a celebrar nuestra boda civil.</p>
     <svg class="orn" width="140" height="22" viewBox="0 0 140 22" aria-hidden="true">
-      <path d="M4 11 H52 M88 11 H136" stroke="#B9A06B" stroke-width="1"></path>
+      <path d="M4 11 H52 M88 11 H136" stroke="#6B7233" stroke-width="1"></path>
       <use href="#flor" transform="translate(70 12) scale(.4)"></use>
     </svg>
   </section>
@@ -348,6 +361,25 @@ button, a { font: inherit; }
     <p class="vestir">Elegancia formal</p>
     <p class="addr" style="max-width: 380px;">Nos encantará compartir este día especial con ustedes. Les invitamos a vestir con un estilo elegante, ideal para celebrar nuestra boda civil.</p>
     <p class="addr" style="max-width: 380px; color: var(--ink); font-weight: 500;">Por favor, evitar el color blanco en su totalidad.</p>
+  </section>
+
+  <section class="sec">
+    <div class="adultos">
+      <p class="eyebrow">Celebración solo para adultos</p>
+      <p>Amamos a sus pequeños, pero en esta ocasión el evento es exclusivo para mayores de edad. Gracias por comprenderlo.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Confirma tu asistencia</h2>
+    <p class="addr">Por favor, confírmanos antes del 6 de febrero de 2027.</p>
+    <form class="rsvp" id="rsvp">
+      <label>Nombre y apellido<input type="text" name="Nombre" autocomplete="name" maxlength="80" required></label>
+      <label>¿Nos acompañas?<select name="Asistencia"><option>Sí asistiré</option><option>No podré asistir</option></select></label>
+      <input class="trampa" type="text" name="_honey" tabindex="-1" autocomplete="off">
+      <button class="btn" type="submit">Confirmar asistencia</button>
+    </form>
+    <p class="rsvp-msg" id="rsvpMsg" role="status"></p>
   </section>
 
   <section class="sec">
@@ -593,6 +625,43 @@ button, a { font: inherit; }
   }
   tick();
   setInterval(tick, 1000);
+
+  // Confirmación de asistencia: cada envío llega por correo mediante FormSubmit.
+  // Se puede confirmar hasta el 6 de febrero de 2027 (15 días antes), hora de Nicaragua.
+  var form = document.getElementById('rsvp');
+  var msg = document.getElementById('rsvpMsg');
+  if (Date.now() > new Date('2027-02-06T23:59:59-06:00').getTime()) {
+    form.hidden = true;
+    msg.textContent = 'El plazo para confirmar ya terminó. Por favor, comunícate directamente con los novios.';
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var boton = form.querySelector('button');
+    var datos = {};
+    new FormData(form).forEach(function (v, k) { datos[k] = v.trim(); });
+    if (!datos.Nombre) { msg.textContent = 'Escribe tu nombre, por favor.'; return; }
+    var va = datos.Asistencia === 'Sí asistiré';
+    if (!va && datos.Personas) datos.Personas = '0';
+    datos._subject = 'Boda: ' + datos.Nombre + ' - ' + datos.Asistencia;
+    datos._template = 'table';
+    boton.disabled = true;
+    boton.textContent = 'Enviando…';
+    msg.textContent = '';
+    function fallo() {
+      boton.disabled = false;
+      boton.textContent = 'Confirmar asistencia';
+      msg.textContent = 'No se pudo enviar. Revisa tu conexión e inténtalo de nuevo.';
+    }
+    fetch('https://formsubmit.co/ajax/peraltaromer58@gmail.com', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(datos)
+    }).then(function (r) { return r.json(); }).then(function (r) {
+      if (String(r.success) !== 'true') return fallo();
+      form.hidden = true;
+      msg.textContent = va ? '¡Gracias! Tu asistencia quedó confirmada.' : 'Gracias por avisarnos. ¡Te vamos a extrañar!';
+    }).catch(fallo);
+  });
 
   // Caja de regalos
   var gift = document.getElementById('gift');
