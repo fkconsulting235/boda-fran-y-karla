@@ -19,11 +19,11 @@
 :root {
   --paper: #FCFAF6;
   --card: #FFFFFF;
-  --ink: #4F3A18;
-  --gold: #8A6A2F;
-  --soft: #6E5A30;
-  --tan: #B9A06B;
-  --line: #E4D9BE;
+  --ink: #3A3F1C;
+  --gold: #6B7233;
+  --soft: #55592F;
+  --tan: #9AA066;
+  --line: #DCDFC4;
   --olive: #6B7233;
   --display: "Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
   --body: "Lora", Georgia, "Times New Roman", serif;
@@ -72,14 +72,14 @@ button, a { font: inherit; }
   border-radius: 4px;
   padding: 26px 28px 30px;
   text-align: center;
-  box-shadow: 0 18px 50px rgba(79, 58, 24, .28), 0 2px 6px rgba(79, 58, 24, .12);
+  box-shadow: 0 18px 50px rgba(58, 63, 28, .28), 0 2px 6px rgba(58, 63, 28, .12);
   display: flex; flex-direction: column; align-items: center; gap: 10px;
 }
 .heart {
   width: 56px; height: 56px; border-radius: 50%;
-  background: linear-gradient(145deg, #A27E3B, #7A5C24);
+  background: linear-gradient(145deg, #7C843F, #555B27);
   display: grid; place-items: center;
-  box-shadow: 0 6px 14px rgba(79, 58, 24, .3);
+  box-shadow: 0 6px 14px rgba(58, 63, 28, .3);
   margin-top: -54px;
 }
 .intro-names { font-family: var(--display); font-weight: 400; font-size: 36px; line-height: 1.12; color: var(--gold); margin-top: 6px; }
@@ -92,12 +92,12 @@ button, a { font: inherit; }
   background: var(--gold); color: #FFFFFF;
   border: 0; border-radius: 999px; cursor: pointer; text-decoration: none;
   font-weight: 500; letter-spacing: .04em;
-  box-shadow: 0 6px 14px rgba(79, 58, 24, .25);
+  box-shadow: 0 6px 14px rgba(58, 63, 28, .25);
   transition: transform .2s ease, background .2s ease;
 }
-.btn:hover { background: #765A25; transform: translateY(-1px); }
+.btn:hover { background: #555B27; transform: translateY(-1px); }
 .btn-line { background: transparent; color: var(--gold); box-shadow: inset 0 0 0 1.5px var(--gold); }
-.btn-line:hover { background: rgba(138, 106, 47, .08); }
+.btn-line:hover { background: rgba(107, 114, 51, .08); }
 .spark { position: absolute; z-index: 1; opacity: .75; animation: flota 9s ease-in-out infinite alternate; }
 @keyframes flota { from { transform: translateY(0) rotate(0); } to { transform: translateY(-18px) rotate(40deg); } }
 
@@ -110,7 +110,7 @@ button, a { font: inherit; }
 .hero-card {
   position: relative; z-index: 2; width: min(100%, 400px);
   background: var(--card); border-radius: 4px;
-  box-shadow: 0 18px 50px rgba(79, 58, 24, .22), 0 2px 6px rgba(79, 58, 24, .1);
+  box-shadow: 0 18px 50px rgba(58, 63, 28, .22), 0 2px 6px rgba(58, 63, 28, .1);
   padding: 40px 24px 36px; text-align: center;
   display: flex; flex-direction: column; align-items: center; gap: 14px;
 }
@@ -145,7 +145,7 @@ button, a { font: inherit; }
 .addr { color: var(--soft); max-width: 340px; }
 .vestir { font-family: var(--display); font-size: clamp(30px, 9vw, 40px); line-height: 1.1; color: var(--gold); text-wrap: balance; }
 .pase { display: inline-flex; align-items: center; justify-content: center; gap: 6px; max-width: 100%; white-space: nowrap; border: 1px solid var(--gold); border-radius: 999px; padding: 7px 14px; margin-top: 4px; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; font-weight: 500; color: var(--gold); }
-.mapa { display: block; width: 100%; max-width: 340px; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; text-decoration: none; background: var(--card); box-shadow: 0 8px 22px rgba(79, 58, 24, .14); transition: transform .2s ease; }
+.mapa { display: block; width: 100%; max-width: 340px; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; text-decoration: none; background: var(--card); box-shadow: 0 8px 22px rgba(58, 63, 28, .14); transition: transform .2s ease; }
 .mapa:hover { transform: translateY(-2px); }
 .mapa svg { display: block; width: 100%; height: auto; }
 .mapa .pie { display: block; padding: 12px; text-align: center; font-size: 14px; letter-spacing: .06em; font-weight: 500; color: var(--gold); border-top: 1px solid var(--line); }
@@ -167,7 +167,7 @@ button, a { font: inherit; }
   display: flex; flex-direction: column; align-items: center; gap: 6px;
   transition: background .2s ease;
 }
-.gift-btn:hover { background: #FBF6EA; }
+.gift-btn:hover { background: #F4F5E9; }
 .gift-btn strong { font-family: var(--display); font-weight: 400; font-size: 22px; }
 .gift-btn small { font-size: 12px; letter-spacing: .26em; text-transform: uppercase; color: var(--soft); }
 .acct { width: 100%; max-width: 340px; display: flex; flex-direction: column; gap: 12px; }
@@ -175,7 +175,7 @@ button, a { font: inherit; }
 .acct-item .bk { font-size: 12px; letter-spacing: .24em; text-transform: uppercase; color: var(--soft); font-weight: 500; }
 .acct-item .num { font-size: 21px; letter-spacing: .06em; font-variant-numeric: tabular-nums; word-break: break-all; }
 .copy { margin-top: 6px; min-height: 40px; padding: 0 22px; background: transparent; color: var(--gold); border: 1.5px solid var(--gold); border-radius: 999px; cursor: pointer; font-size: 14px; letter-spacing: .06em; }
-.copy:hover { background: rgba(138, 106, 47, .08); }
+.copy:hover { background: rgba(107, 114, 51, .08); }
 .titular { font-style: italic; color: var(--soft); }
 
 .foot { margin-top: 56px; min-height: 300px; align-items: center; }
@@ -187,9 +187,9 @@ button, a { font: inherit; }
   right: max(16px, env(safe-area-inset-right, 0px));
   bottom: calc(16px + env(safe-area-inset-bottom, 0px));
   width: 54px; height: 54px; border-radius: 50%; border: 0; cursor: pointer;
-  background: linear-gradient(145deg, #A27E3B, #7A5C24);
+  background: linear-gradient(145deg, #7C843F, #555B27);
   display: grid; place-items: center;
-  box-shadow: 0 8px 20px rgba(79, 58, 24, .38);
+  box-shadow: 0 8px 20px rgba(58, 63, 28, .38);
 }
 .musica .i-pause { display: none; }
 .musica.on .i-play { display: none; }
@@ -224,7 +224,7 @@ button, a { font: inherit; }
       <path d="M0 -3 L0 -48"></path>
       <path d="M0 -14 L6 -22 M0 -14 L-6 -22 M0 -26 L7 -34 M0 -26 L-7 -34 M0 -38 L4 -43 M0 -38 L-4 -43"></path>
     </g>
-    <g id="flor" fill="#FCFAF6" stroke="#B9A06B" stroke-width="0.9" stroke-linecap="round">
+    <g id="flor" fill="#FCFAF6" stroke="#9AA066" stroke-width="0.9" stroke-linecap="round">
       <ellipse cx="0" cy="-15" rx="8" ry="15"></ellipse>
       <ellipse cx="0" cy="-15" rx="8" ry="15" transform="rotate(72)"></ellipse>
       <ellipse cx="0" cy="-15" rx="8" ry="15" transform="rotate(144)"></ellipse>
@@ -235,11 +235,11 @@ button, a { font: inherit; }
       <ellipse cx="0" cy="-9" rx="3.5" ry="7" transform="rotate(180)" fill="none"></ellipse>
       <ellipse cx="0" cy="-9" rx="3.5" ry="7" transform="rotate(252)" fill="none"></ellipse>
       <ellipse cx="0" cy="-9" rx="3.5" ry="7" transform="rotate(324)" fill="none"></ellipse>
-      <circle cx="0" cy="0" r="3" fill="#B9A06B"></circle>
+      <circle cx="0" cy="0" r="3" fill="#9AA066"></circle>
       <circle cx="0" cy="0" r="6" fill="none" stroke-width="1.6" stroke-dasharray="0.1 3.2"></circle>
     </g>
     <g id="motivo">
-      <g fill="none" stroke="#B9A06B" stroke-width="1.1" stroke-linecap="round">
+      <g fill="none" stroke="#9AA066" stroke-width="1.1" stroke-linecap="round">
         <path d="M40 330 C18 262 92 244 102 192 C112 142 58 120 88 72 C108 38 158 32 190 52"></path>
         <path d="M102 192 C152 204 204 182 232 142 C256 108 298 112 318 82"></path>
         <path d="M232 142 C250 180 272 200 300 206"></path>
@@ -263,7 +263,7 @@ button, a { font: inherit; }
     </g>
     <pattern id="toileA" width="360" height="360" patternUnits="userSpaceOnUse"><use href="#motivo"></use></pattern>
     <pattern id="toileB" width="360" height="360" patternUnits="userSpaceOnUse" patternTransform="translate(180 180) rotate(180 180 180) scale(.85)"><use href="#motivo"></use></pattern>
-    <symbol id="chispa" viewBox="-8 -8 16 16"><path d="M0 -7 L0 7 M-6 -3.5 L6 3.5 M-6 3.5 L6 -3.5" stroke="#B9A06B" stroke-width="1.6" stroke-linecap="round" fill="none"></path></symbol>
+    <symbol id="chispa" viewBox="-8 -8 16 16"><path d="M0 -7 L0 7 M-6 -3.5 L6 3.5 M-6 3.5 L6 -3.5" stroke="#9AA066" stroke-width="1.6" stroke-linecap="round" fill="none"></path></symbol>
   </defs>
 </svg>
 
@@ -339,23 +339,23 @@ button, a { font: inherit; }
     <p class="addr">Km 6½ Carretera Nueva a León, Managua.<br>Donde fue El Panorama, sector Las Piedrecitas.</p>
     <a class="mapa" target="_blank" rel="noopener" aria-label="Ver Brasas del Sur en Google Maps" href="https://www.google.com/maps/place/Brasas+del+Sur/@12.131912,-86.3166685,18z/data=!3m1!4b1!4m6!3m5!1s0x8f7155001ded5b7d:0xa4a9b9534fad01d0!8m2!3d12.131912!4d-86.3156671!16s%2Fg%2F11x66mf4_v">
       <svg viewBox="0 0 340 190" aria-hidden="true">
-        <rect width="340" height="190" fill="#EFE8D6"></rect>
+        <rect width="340" height="190" fill="#E9EBD8"></rect>
         <path d="M200 -10 C260 10 330 30 350 60 L350 -10 Z" fill="#D5DDBC"></path>
         <path d="M-10 190 C40 170 70 175 110 200 L-10 200 Z" fill="#D5DDBC"></path>
-        <g fill="none" stroke="#E0D5B8" stroke-width="3">
+        <g fill="none" stroke="#D6D9BB" stroke-width="3">
           <path d="M40 -10 L60 200"></path><path d="M250 -10 L262 200"></path>
           <path d="M-10 40 L350 55"></path><path d="M-10 170 L350 150"></path>
         </g>
-        <path d="M-10 150 C80 130 160 100 350 72" fill="none" stroke="#D2C294" stroke-width="17"></path>
+        <path d="M-10 150 C80 130 160 100 350 72" fill="none" stroke="#BCC192" stroke-width="17"></path>
         <path d="M-10 150 C80 130 160 100 350 72" fill="none" stroke="#FFFFFF" stroke-width="12"></path>
-        <path d="M118 -10 C138 60 150 130 172 200" fill="none" stroke="#D2C294" stroke-width="11"></path>
+        <path d="M118 -10 C138 60 150 130 172 200" fill="none" stroke="#BCC192" stroke-width="11"></path>
         <path d="M118 -10 C138 60 150 130 172 200" fill="none" stroke="#FFFFFF" stroke-width="7"></path>
-        <text x="22" y="146" transform="rotate(-11 22 146)" font-family="Lora, Georgia, serif" font-size="9" fill="#6E5A30">Carretera Nueva a León</text>
-        <ellipse cx="170" cy="112" rx="9" ry="3" fill="#4F3A18" opacity=".25"></ellipse>
-        <path d="M170 110 C158 94 154 88 154 80 A16 16 0 0 1 186 80 C186 88 182 94 170 110 Z" fill="#8A6A2F"></path>
+        <text x="22" y="146" transform="rotate(-11 22 146)" font-family="Lora, Georgia, serif" font-size="9" fill="#55592F">Carretera Nueva a León</text>
+        <ellipse cx="170" cy="112" rx="9" ry="3" fill="#3A3F1C" opacity=".25"></ellipse>
+        <path d="M170 110 C158 94 154 88 154 80 A16 16 0 0 1 186 80 C186 88 182 94 170 110 Z" fill="#6B7233"></path>
         <circle cx="170" cy="80" r="6" fill="#FFFFFF"></circle>
-        <rect x="194" y="64" width="112" height="26" rx="4" fill="#FFFFFF" stroke="#E4D9BE"></rect>
-        <text x="250" y="81" text-anchor="middle" font-family="Lora, Georgia, serif" font-size="12" font-weight="500" fill="#4F3A18">Brasas del Sur</text>
+        <rect x="194" y="64" width="112" height="26" rx="4" fill="#FFFFFF" stroke="#DCDFC4"></rect>
+        <text x="250" y="81" text-anchor="middle" font-family="Lora, Georgia, serif" font-size="12" font-weight="500" fill="#3A3F1C">Brasas del Sur</text>
       </svg>
       <span class="pie">Ver en Google Maps</span>
     </a>
@@ -394,7 +394,7 @@ button, a { font: inherit; }
     <h2>Caja de regalos</h2>
     <p style="max-width: 400px; font-style: italic; color: var(--soft);">Agradecemos de corazón cualquier detalle con el que desees bendecir el inicio de nuestra vida juntos. Podrán hacerlo a través de cualquiera de las siguientes opciones:</p>
     <button class="gift-btn" id="gift" type="button" aria-expanded="false" aria-controls="giftBody">
-      <svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#8A6A2F" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="13" width="26" height="17" rx="1"></rect><rect x="2" y="9" width="30" height="5" rx="1"></rect><path d="M17 9 V30"></path><path d="M17 9 C14 3 8 3 9 7 C10 10 17 9 17 9 Z M17 9 C20 3 26 3 25 7 C24 10 17 9 17 9 Z"></path></svg>
+      <svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#6B7233" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="13" width="26" height="17" rx="1"></rect><rect x="2" y="9" width="30" height="5" rx="1"></rect><path d="M17 9 V30"></path><path d="M17 9 C14 3 8 3 9 7 C10 10 17 9 17 9 Z M17 9 C20 3 26 3 25 7 C24 10 17 9 17 9 Z"></path></svg>
       <strong id="giftTitle">Abrir caja de regalos</strong>
       <small id="giftHint">Toca para abrir</small>
     </button>
