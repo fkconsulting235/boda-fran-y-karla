@@ -383,6 +383,7 @@ button, a { font: inherit; }
     <p class="addr">Por favor, confírmanos antes del 6 de febrero de 2027.</p>
     <form class="rsvp" id="rsvp">
       <label>Nombre y apellido<input type="text" name="Nombre" autocomplete="name" maxlength="80" required></label>
+      <label>Número de teléfono<input type="tel" name="Teléfono" autocomplete="tel" inputmode="tel" maxlength="20" required></label>
       <label>¿Nos acompañas?<select name="Asistencia"><option>Sí asistiré</option><option>No podré asistir</option></select></label>
       <input type="hidden" name="Invitación" value="Pase para 1">
       <input type="hidden" name="Personas" value="1">
@@ -644,12 +645,27 @@ button, a { font: inherit; }
     form.hidden = true;
     msg.textContent = 'El plazo para confirmar ya terminó. Por favor, comunícate directamente con los novios.';
   }
+  // Muestra un campo de nombre por cada persona que asistirá.
+  function campos() {
+    var va = form.elements['Asistencia'].value === 'Sí asistiré';
+    var sel = form.elements['Personas'];
+    var total = va && sel ? Number(sel.value) : 1;
+    Array.prototype.forEach.call(form.querySelectorAll('.acompanante'), function (el) {
+      var fuera = Number(el.getAttribute('data-persona')) > total;
+      el.hidden = fuera;
+      el.querySelector('input').disabled = fuera;
+    });
+  }
+  form.addEventListener('change', campos);
+  campos();
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var boton = form.querySelector('button');
     var datos = {};
     new FormData(form).forEach(function (v, k) { datos[k] = v.trim(); });
-    if (!datos.Nombre) { msg.textContent = 'Escribe tu nombre, por favor.'; return; }
+    var falta = Object.keys(datos).some(function (k) { return k.indexOf('Nombre') === 0 && !datos[k]; });
+    if (falta) { msg.textContent = 'Escribe el nombre de cada persona, por favor.'; return; }
+    if ((datos['Teléfono'] || '').replace(/\D/g, '').length < 8) { msg.textContent = 'Escribe un número de teléfono válido, por favor.'; return; }
     var va = datos.Asistencia === 'Sí asistiré';
     if (!va && datos.Personas) datos.Personas = '0';
     datos._subject = 'Boda: ' + datos.Nombre + ' - ' + datos.Asistencia;
