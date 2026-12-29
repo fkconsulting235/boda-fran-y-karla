@@ -637,7 +637,7 @@ button, a { font: inherit; }
   tick();
   setInterval(tick, 1000);
 
-  // Confirmación de asistencia: cada envío llega por correo mediante FormSubmit.
+  // Confirmación de asistencia: se guarda y llega por correo mediante Google Apps Script.
   // Se puede confirmar hasta el 6 de febrero de 2027 (15 días antes), hora de Nicaragua.
   var form = document.getElementById('rsvp');
   var msg = document.getElementById('rsvpMsg');
@@ -668,9 +668,6 @@ button, a { font: inherit; }
     if ((datos['Teléfono'] || '').replace(/\D/g, '').length < 8) { msg.textContent = 'Escribe un número de teléfono válido, por favor.'; return; }
     var va = datos.Asistencia === 'Sí asistiré';
     if (!va && datos.Personas) datos.Personas = '0';
-    datos._subject = 'Boda: ' + datos.Nombre + ' - ' + datos.Asistencia;
-    datos._template = 'table';
-    datos._cc = 'karlafer1299@gmail.com';
     boton.disabled = true;
     boton.textContent = 'Enviando…';
     msg.textContent = '';
@@ -679,9 +676,9 @@ button, a { font: inherit; }
       boton.textContent = 'Confirmar asistencia';
       msg.textContent = 'No se pudo enviar. Revisa tu conexión e inténtalo de nuevo.';
     }
-    fetch('https://formsubmit.co/ajax/peraltaromer58@gmail.com', {
+    // Sin encabezados propios: así Apps Script acepta el envío desde otra página.
+    fetch('https://script.google.com/macros/s/AKfycbzTlME5F_ondiXPPTImCTQkYDs_o_zpnbZVSzsBqy868CzGWjR2pKH9B25hNOC3Fq_kjQ/exec', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify(datos)
     }).then(function (r) { return r.json(); }).then(function (r) {
       if (String(r.success) !== 'true') return fallo();
